@@ -1,0 +1,35 @@
+# Production Configuration - IEEE 12207 Compliant
+
+# Active Learning Configuration
+active_learning:
+  batch_size: 100
+  uncertainty_threshold: 0.45
+  max_iterations: 50
+  min_labeled_samples: 500
+  random_sampling_ratio: 0.1
+
+# Pipeline Configuration
+pipeline:
+  candidate_batch_size: 100
+  drift_window: 1000
+  drift_threshold: 0.7
+  retrain_volume_threshold: 500
+  retrain_time_threshold: 3600  # 1 hour
+
+# Data Storage
+storage:
+  raw_data: "data/raw/"
+  processed_data: "data/processed/"
+  labeled_data: "data/labeled/"
+  unlabeled_data: "data/unlabeled/"
+  model_dir: "models/saved/"
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/active_learning.log"
+
+# Cost Parameters
+economics:
+  cost_per_label: 0.50  # USD per label
+  target_accuracy: 0.85

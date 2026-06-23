@@ -1,0 +1,74 @@
+[
+  {
+    "iteration": 1,
+    "accuracy": 1.0,
+    "labeled_samples": 600,
+    "total_cost": 50.0,
+    "improvement": 0.0,
+    "timestamp": "2026-06-23T15:23:40.892095"
+  },
+  {
+    "iteration": 2,
+    "accuracy": 0.9985714285714286,
+    "labeled_samples": 700,
+    "total_cost": 100.0,
+    "improvement": -0.0014285714285714457,
+    "timestamp": "2026-06-23T15:23:41.119271"
+  },
+  {
+    "iteration": 3,
+    "accuracy": 0.99875,
+    "labeled_samples": 800,
+    "total_cost": 150.0,
+    "improvement": 0.00017857142857147235,
+    "timestamp": "2026-06-23T15:23:41.332892"
+  },
+  {
+    "iteration": 1,
+    "accuracy": 1.0,
+    "labeled_samples": 600,
+    "total_cost": 50.0,
+    "improvement": 0.0,
+    "timestamp": "2026-06-23T15:26:02.439864"
+  },
+  {
+    "iteration": 2,
+    "accuracy": 1.0,
+    "labeled_samples": 700,
+    "total_cost": 100.0,
+    "improvement": 0.0,
+    "timestamp": "2026-06-23T15:26:02.635578"
+  },
+  {
+    "iteration": 3,
+    "accuracy": 0.99875,
+    "labeled_samples": 800,
+    "total_cost": 150.0,
+    "improvement": -0.0012499999999999734,
+    "timestamp": "2026-06-23T15:26:02.870321"
+  },
+  {
+    "iteration": 1,
+    "accuracy": 1.0,
+    "labeled_samples": 600,
+    "total_cost": 50.0,
+    "improvement": 0.0,
+    "timestamp": "2026-06-23T15:33:28.070203"
+  },
+  {
+    "iteration": 2,
+    "accuracy": 1.0,
+    "labeled_samples": 700,
+    "total_cost": 100.0,
+    "improvement": 0.0,
+    "timestamp": "2026-06-23T15:33:28.312099"
+  },
+  {
+    "iteration": 3,
+    "accuracy": 1.0,
+    "labeled_samples": 800,
+    "total_cost": 150.0,
+    "improvement": 0.0,
+    "timestamp": "2026-06-23T15:33:28.549165"
+  }
+]

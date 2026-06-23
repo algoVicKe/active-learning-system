@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+
+# Data
+data/raw/*.csv
+data/processed/*.pkl
+data/labeled/*.pkl
+data/unlabeled/*.pkl
+
+# Models
+models/saved/*.pkl
+models/saved/*.joblib
+
+# Logs
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config with secrets
+.env
+*.secret.yaml
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env/
+
+# Python virtual environment files
+lib64/
+pyvenv.cfg
+bin/
+include/
+lib/
+share/
