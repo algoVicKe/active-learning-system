@@ -77,27 +77,10 @@ active-learning-system/
 └── models/saved/           # Saved models
 ```
 
-## Example Output
-
-```
-============================================================
-Active Learning Results
-============================================================
-Accuracy Improvement: 0.0234
-Total Cost: $150.00
-ROI: 15.60%
-Final Status: {'iteration': 3, 'labeled_samples': 800, 'accuracy': 0.8754}
-```
-
-## License
-
-MIT
-
 ## Author
 
-Your Name
+AlgoVicKe
 
 ## Acknowledgments
 
 - IEEE Computer Society for SWEBOK guidelines
-- Scikit-learn for ML components
